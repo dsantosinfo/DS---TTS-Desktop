@@ -1,0 +1,7 @@
+pyaudio
+groq
+edge-tts
+pydub
+python-dotenv
+pyperclip
+pygame
